@@ -1,6 +1,6 @@
 # Kondo-scratch
 ここにあるsb3ファイルは私が作ったスクラッチプロジェクトです。
-全てのファイルは[scratch](https://scratch.mit.edu)、[turbwarp](https://turbowarp.org)、[penguinmod](penguinmod.com)、などでの動作を保証しています。
+全てのファイルは[scratch](https://scratch.mit.edu)、[turbwarp](https://turbowarp.org)、[penguinmod](https://penguinmod.com)、などでの動作を保証しています。
 たまに先生公認のファイルもあります。
 
 ## ライセンス
