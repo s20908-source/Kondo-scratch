@@ -8,3 +8,6 @@ MIT
 
 ## 作者、管理者、サポーター
 ・Mr.kondo
+
+## URL
+https://github.com/s20908-source/kondo-scratch
