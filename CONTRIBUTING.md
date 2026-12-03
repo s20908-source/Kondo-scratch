@@ -1,2 +1,2 @@
 # CONTRIBUTING
-・patreon
+・[patreon](https://patreon.com/verymodmc)
