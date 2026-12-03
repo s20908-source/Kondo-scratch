@@ -10,5 +10,5 @@ MIT
 ・Mr.kondo
 
 ## URL
-[github](https://github.com/s20908-source/kondo-scratch)
-[scratch](https://scratch.mit.edu)
+・[github](https://github.com/s20908-source/kondo-scratch)    
+・[scratch](https://scratch.mit.edu)
